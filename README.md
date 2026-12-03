@@ -1,10 +1,10 @@
-# 🍕 ContosoPizza
+#  ContosoPizza
 
-\<h2>📌 Project Overview\</h2>
+ ##Project Overview
 
 ContosoPizza is an ASP.NET Core Web API project developed using C#. It demonstrates RESTful API development and CRUD (Create, Read, Update, Delete) operations for managing pizza records. It also includes a Weather Forecast API that generates sample weather information.
 
-\<h2>🛠️ Technologies Used\</h2>
+## Technologies Used
 
 - C#
 - ASP.NET Core Web API
@@ -12,7 +12,7 @@ ContosoPizza is an ASP.NET Core Web API project developed using C#. It demonstra
 - LINQ
 - RESTful APIs
 
-\<h2>📂 Project Structure\</h2>
+ ## Project Structure
 
 ```text
 ContosoPizza/
@@ -34,7 +34,7 @@ ContosoPizza/
 └── appsettings.Development.json
 ```
 
-\<h2>✨ Features\</h2>
+## Features
 
 \<h3>1. Pizza Management (CRUD Operations)\</h3>
 
@@ -139,6 +139,6 @@ Use the local URL displayed in the terminal to test the API endpoints using an H
 
 ---
 
-## 🎯 Conclusion
+## Conclusion
 
 ContosoPizza demonstrates the development of RESTful APIs using C# and ASP.NET Core. Through this project, CRUD operations, controller-based architecture, model creation, service implementation, and API response handling are implemented. The project provides a foundation for understanding Web API development and can be extended further by integrating a database and adding more advanced features.
