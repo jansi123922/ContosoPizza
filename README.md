@@ -36,7 +36,7 @@ ContosoPizza/
 
 ## Features
 
-\<h3>1. Pizza Management (CRUD Operations)\</h3>
+### 1. Pizza Management (CRUD Operations)
 
 - Retrieve all pizzas.
 - Retrieve a pizza by its ID.
@@ -45,13 +45,13 @@ ContosoPizza/
 - Delete a pizza.
 - Handle invalid requests and missing records.
 
-\<h3>2. Pizza Model\</h3>
+### 2. Pizza Model
 
 The Pizza model contains the following properties:
 
 \<table>   \<tr>     \<th>Property\</th>     \<th>Data Type\</th>     \<th>Description\</th>   \</tr>   \<tr>     \<td>Id\</td>     \<td>int\</td>     \<td>Unique pizza identifier\</td>   \</tr>   \<tr>     \<td>Name\</td>     \<td>string?\</td>     \<td>Name of the pizza\</td>   \</tr>   \<tr>     \<td>IsGlutenFree\</td>     \<td>bool\</td>     \<td>Indicates whether the pizza is gluten-free\</td>   \</tr> \</table>
 
-\<h3>3. Pizza Service\</h3>
+### 3. Pizza Service
 
 PizzaService manages pizza records using an in-memory List.
 
@@ -69,28 +69,28 @@ PizzaService manages pizza records using an in-memory List.
 | 1  | Classic Italian | No             |
 | 2  | Veggie          | Yes            |
 
-\<h3>4. Weather Forecast API\</h3>
+### 4. Weather Forecast API\</h3>
 
 - Generates weather forecasts for five upcoming days.
 - Displays forecast dates.
 - Generates random temperatures.
 - Provides random weather summaries.
 
-\<h2>🌐 API Endpoints\</h2>
+## API Endpoints
 
-\<h3>PizzaController\</h3>
+### PizzaController
 
 Base Route: `/Pizza`
 
 \<table>   \<tr>     \<th>HTTP Method\</th>     \<th>Endpoint\</th>     \<th>Description\</th>   \</tr>   \<tr>     \<td>GET\</td>     \<td>/Pizza\</td>     \<td>Retrieve all pizzas\</td>   \</tr>   \<tr>     \<td>GET\</td>     \<td>/Pizza/{id}\</td>     \<td>Retrieve pizza by ID\</td>   \</tr>   \<tr>     \<td>POST\</td>     \<td>/Pizza\</td>     \<td>Create a new pizza\</td>   \</tr>   \<tr>     \<td>PUT\</td>     \<td>/Pizza/{id}\</td>     \<td>Update an existing pizza\</td>   \</tr>   \<tr>     \<td>DELETE\</td>     \<td>/Pizza/{id}\</td>     \<td>Delete a pizza\</td>   \</tr> \</table>
 
-\<h3>WeatherForecastController\</h3>
+### WeatherForecastController
 
 Base Route: `/WeatherForecast`
 
 \<table>   \<tr>     \<th>HTTP Method\</th>     \<th>Endpoint\</th>     \<th>Description\</th>   \</tr>   \<tr>     \<td>GET\</td>     \<td>/WeatherForecast\</td>     \<td>Retrieve five generated weather forecasts\</td>   \</tr> \</table>
 
-\<h2>📋 HTTP Status Codes\</h2>
+## HTTP Status Codes
 
 | Status Code     | Description                      |
 | --------------- | -------------------------------- |
@@ -100,14 +100,14 @@ Base Route: `/WeatherForecast`
 | 400 Bad Request | Invalid request or mismatched ID |
 | 404 Not Found   | Pizza record not found           |
 
-\<h2>⚙️ Getting Started\</h2>
+## Getting Started
 
-\<h3>Prerequisites\</h3>
+### Prerequisites
 
 - .NET SDK
 - Visual Studio or Visual Studio Code
 
-\<h3>Installation\</h3>
+### Installation
 
 **1. Clone the repository**
 
